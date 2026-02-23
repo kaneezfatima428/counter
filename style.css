@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.counter-container {
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#counter {
+    font-size: 60px;
+    margin: 20px 0;
+    color: #333;
+}
+
+.btn-container button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#increase {
+    background-color: #28a745;
+    color: white;
+}
+
+#increase:hover {
+    background-color: #218838;
+}
+
+#decrease {
+    background-color: #dc3545;
+    color: white;
+}
+
+#decrease:hover {
+    background-color: #c82333;
+}
